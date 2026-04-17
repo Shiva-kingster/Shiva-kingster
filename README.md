@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi 👋, I'm Shivendra
 
-<!--
-**Shiva-kingster/Shiva-kingster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Developer | AI Bot Builder  
 
-Here are some ideas to get you started:
+## 🔥 Skills
+- Python, Flask
+- HTML, CSS, JavaScript
+- APIs (OpenAI, WhatsApp, Google Sheets)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+### 🤖 WhatsApp AI Bot
+- Auto reply bot using OpenAI + WATI
+- Lead generation system
+
+### 📊 Lead Dashboard
+- Built with Flask
+- Manage leads, status, and conversations
+
+## 📫 Contact
+- Email: shivendrasingh2430@gmail.com
+  
+
